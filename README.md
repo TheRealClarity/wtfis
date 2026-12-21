@@ -11,7 +11,6 @@ Just sideload the IPA from the [releases](https://github.com/TheRealClarity/wtfi
 Migration from older alpha releases isn't supported. Please use Cydia Eraser.
 
 wtfis has been thoroughly tested, but as all jailbreaks, there's a risk of a bootloop. I assume no responsibility for any damage caused to your device.
-Check the [disclaimer](https://github.com/TheRealClarity/codename_wtfis/blob/main/lol.txt) for more info.
 
 ## Building
 
@@ -24,9 +23,7 @@ After that, just type `make`.
 
 ## Exploits/Techniques
 
-- Kernel Exploit: [sock_port_2_legacy](https://github.com/kok3shidoll/sock_port_2_legacy) - [Dora](https://github.com/kok3shidoll)
 - Untether: [daibutsu](https://github.com/kok3shidoll/daibutsu) - [Dora](https://github.com/kok3shidoll)
-- KASLR Leak: [Trident Info Leak](https://github.com/Siguza/PhoenixNonce/blob/65bb98fd6e23d08fa73aabcf675c76108858a1a1/PhoenixNonce/exploit64.m#L447) - [Siguza](https://github.com/Siguza) and [Tihmstar](https://github.com/tihmstar)
 - kcall: [Siguza](https://github.com/Siguza) and [CoolStar](https://github.com/coolstar)
 - kppless techniques: [Dora](https://github.com/kok3shidoll/) and [Xerub](https://github.com/xerub/)
 - Post Exploitation: [qwertyoruiop](https://github.com/kpwn), FriedAppleTeam and Pangu

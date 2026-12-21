@@ -3,9 +3,10 @@ BUILD_CONFIG 	= Release
 
 CLANG 			= clang -isysroot "$(shell xcrun --show-sdk-path --sdk iphoneos)"
 ARCH 			= -arch arm64
-FRAMEWORKS		= -framework IOKit -framework Foundation -framework UIKit
-C_FLAGS 		= -I./$(TARGET)/ -I./$(TARGET)/include
-UNTETHER_FLAGS	= -DUNTETHER -mios-version-min=8.0
+FRAMEWORKS		= -framework IOKit -framework Foundation -framework UIKit -framework CFNetwork
+C_FLAGS 		= -I$(TARGET)/ -I$(TARGET)/include -I$(TARGET)/trigonlegacy
+UNTETHER_FLAGS	= -DUNTETHER -DARM64 -DNOMAIN -mios-version-min=8.0
+JBME_FLAGS		= -DJBME -DARM64 -DNOMAIN -mios-version-min=8.0
 
 .PHONY: all clean untether ipa
 
@@ -24,8 +25,12 @@ clean:
 	sudo rm -rf untether/untether untether/untether.tar untether/wtfis untether/package
 	
 untether:
-	$(CLANG) $(UNTETHER_FLAGS) $(ARCH) $(FRAMEWORKS) $(C_FLAGS) ./untether/main.m  ./$(TARGET)/jailbreak.m ./$(TARGET)/kernel_memory.c \
-		./$(TARGET)/offsets.m ./$(TARGET)/patchfinder64.c ./$(TARGET)/exploit_utilities.c ./$(TARGET)/exploit.c -o untether/untether
+	$(CLANG) $(UNTETHER_FLAGS) $(ARCH) $(FRAMEWORKS) $(C_FLAGS) untether/main.c $(TARGET)/*.c $(TARGET)/trigonlegacy/*.c -o untether/untether
 	strip untether/untether
 	ldid -Hsha1 -Suntether/ent.xml untether/untether
 	cd untether && sudo ./package.sh app
+
+jbme:
+	$(CLANG) $(JBME_FLAGS) $(ARCH) $(FRAMEWORKS) $(C_FLAGS) untether/main.c $(TARGET)/*.c $(TARGET)/trigonlegacy/*.c -o out/jailbreak.bin
+	strip out/jailbreak.bin
+	ldid -Hsha1 -Suntether/ent.xml out/jailbreak.bin

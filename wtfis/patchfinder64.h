@@ -12,9 +12,9 @@
 
 #ifdef __LP64__
 
-#include <stdint.h>
 #include <CoreFoundation/CoreFoundation.h>
 #include <mach/vm_map.h>
+#include <stdint.h>
 
 // helper
 uint64_t find_all_proc(uint64_t region, uint8_t* kdata, size_t ksize);
@@ -34,7 +34,7 @@ uint64_t find_amfi_execve_hook(uint64_t region, uint8_t* kdata, size_t ksize);
 
 // Sandbox
 uint64_t find_memset(uint64_t region, uint8_t* kdata, size_t ksize);
-uint64_t find_GOT_address_with_bl_64(uint64_t region, uint8_t* kdata, size_t ksize, uint32_t *insn);
+uint64_t find_GOT_address_with_bl_64(uint64_t region, uint8_t* kdata, size_t ksize, uint32_t* insn);
 uint64_t find_sb_memset_got(uint64_t region, uint8_t* kdata, size_t ksize, uint64_t sb);
 uint64_t find_sb_PE_i_can_has_debugger_got(uint64_t region, uint8_t* kdata, size_t ksize, uint64_t sb);
 uint64_t find_sb_vfs_rootvnode_got(uint64_t region, uint8_t* kdata, size_t ksize, uint64_t sb);
@@ -135,7 +135,7 @@ uint64_t find_proc_check_fork_lr(uint64_t region, uint8_t* kdata, size_t ksize, 
 
 // KPP
 uint64_t find_cpacr_el1(uint64_t region, uint8_t* kdata, size_t ksize);
-uint64_t find_pmap_location(uint64_t region, uint8_t *kdata, size_t ksize);
+uint64_t find_pmap_location(uint64_t region, uint8_t* kdata, size_t ksize);
 uint64_t find_ttbr1_el1(uint64_t region, uint8_t* kdata, size_t ksize);
 uint64_t find_gPhysAddr(uint64_t region, uint8_t* kdata, size_t ksize);
 uint64_t find_gVirtAddr(uint64_t region, uint8_t* kdata, size_t ksize);

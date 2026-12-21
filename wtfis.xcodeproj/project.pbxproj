@@ -7,55 +7,54 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		7C02A2DD2AE98851007EA23C /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C02A2D62AE98851007EA23C /* main.m */; };
 		7C02A2E72AEDA9E1007EA23C /* untether.tar in Resources */ = {isa = PBXBuildFile; fileRef = 7C02A2E62AEDA9E1007EA23C /* untether.tar */; };
 		7C0526382AF44ED8001F03F2 /* com.trc.wtfisuntether_iphoneos-arm.deb in Resources */ = {isa = PBXBuildFile; fileRef = 7C02A2E32AE9965D007EA23C /* com.trc.wtfisuntether_iphoneos-arm.deb */; };
-		7C05263C2AF47FAE001F03F2 /* wtfis.list in Resources */ = {isa = PBXBuildFile; fileRef = 7C05263B2AF47FAE001F03F2 /* wtfis.list */; };
-		7C38FC142A801FFF007327B5 /* export_stuff.c in Sources */ = {isa = PBXBuildFile; fileRef = 7C38FC0F2A801FFF007327B5 /* export_stuff.c */; };
 		7C38FC172A801FFF007327B5 /* haxx_override.c in Sources */ = {isa = PBXBuildFile; fileRef = 7C38FC122A801FFF007327B5 /* haxx_override.c */; };
 		7C6F1CB02A6372D1006F2486 /* bootstrap.tar in Resources */ = {isa = PBXBuildFile; fileRef = 7C6F1CAC2A6372D1006F2486 /* bootstrap.tar */; };
-		7C6F1CB32A6372D1006F2486 /* tar in Resources */ = {isa = PBXBuildFile; fileRef = 7C6F1CAF2A6372D1006F2486 /* tar */; };
-		7C9736852A51FD060091D22B /* jailbreak.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C9736842A51FD060091D22B /* jailbreak.m */; };
+		A10000000000000000000009 /* tar.c in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* tar.c */; };
+		7C9736862A51FD060091D22B /* bootstrap.c in Sources */ = {isa = PBXBuildFile; fileRef = 7C9736872A51FD060091D22B /* bootstrap.c */; };
+		7C9736852A51FD060091D22B /* jailbreak.c in Sources */ = {isa = PBXBuildFile; fileRef = 7C9736842A51FD060091D22B /* jailbreak.c */; };
 		7C97368D2A51FF300091D22B /* patchfinder64.c in Sources */ = {isa = PBXBuildFile; fileRef = 7C97368A2A51FF300091D22B /* patchfinder64.c */; };
 		8288501222E07303005D10FC /* kernel_memory.c in Sources */ = {isa = PBXBuildFile; fileRef = 8288501022E07303005D10FC /* kernel_memory.c */; };
-		8288501522E07C15005D10FC /* offsets.m in Sources */ = {isa = PBXBuildFile; fileRef = 8288501322E07C14005D10FC /* offsets.m */; };
 		82F179F122DF4ED700231F8C /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 82F179F022DF4ED700231F8C /* AppDelegate.m */; };
 		82F179F422DF4ED700231F8C /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 82F179F322DF4ED700231F8C /* ViewController.m */; };
 		82F179F722DF4ED700231F8C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 82F179F522DF4ED700231F8C /* Main.storyboard */; };
 		82F179F922DF4ED700231F8C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 82F179F822DF4ED700231F8C /* Assets.xcassets */; };
 		82F179FC22DF4ED700231F8C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 82F179FA22DF4ED700231F8C /* LaunchScreen.storyboard */; };
 		82F179FF22DF4ED700231F8C /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 82F179FE22DF4ED700231F8C /* main.m */; };
-		82F17A2322DF4EF100231F8C /* exploit.c in Sources */ = {isa = PBXBuildFile; fileRef = 82F17A2122DF4EF100231F8C /* exploit.c */; };
 		82F17A2622DF4F1C00231F8C /* exploit_utilities.c in Sources */ = {isa = PBXBuildFile; fileRef = 82F17A2422DF4F1C00231F8C /* exploit_utilities.c */; };
+		A10000000000000000000001 /* device.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* device.c */; };
+		A10000000000000000000002 /* kern_rw.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* kern_rw.c */; };
+		A10000000000000000000003 /* macho.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* macho.c */; };
+		A10000000000000000000004 /* memory.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* memory.c */; };
+		A10000000000000000000005 /* patchfinder.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* patchfinder.c */; };
+		A10000000000000000000006 /* surface.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* surface.c */; };
+		A10000000000000000000007 /* trigon-legacy.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* trigon-legacy.c */; };
+		A10000000000000000000008 /* utils.c in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* utils.c */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		7C02A2D52AE98851007EA23C /* loadruncmd */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = loadruncmd; sourceTree = "<group>"; };
-		7C02A2D62AE98851007EA23C /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		7C02A2D62AE98851007EA23C /* main.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = main.c; sourceTree = "<group>"; };
 		7C02A2D72AE98851007EA23C /* package */ = {isa = PBXFileReference; lastKnownFileType = folder; path = package; sourceTree = "<group>"; };
 		7C02A2D82AE98851007EA23C /* package.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = package.sh; sourceTree = "<group>"; };
 		7C02A2DA2AE98851007EA23C /* package-debian */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "package-debian"; sourceTree = "<group>"; };
 		7C02A2E32AE9965D007EA23C /* com.trc.wtfisuntether_iphoneos-arm.deb */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = "com.trc.wtfisuntether_iphoneos-arm.deb"; sourceTree = "<group>"; };
 		7C02A2E62AEDA9E1007EA23C /* untether.tar */ = {isa = PBXFileReference; lastKnownFileType = archive.tar; path = untether.tar; sourceTree = "<group>"; };
-		7C05263B2AF47FAE001F03F2 /* wtfis.list */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = wtfis.list; sourceTree = "<group>"; };
-		7C38FC0E2A801FFF007327B5 /* export_stuff.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = export_stuff.h; sourceTree = "<group>"; };
-		7C38FC0F2A801FFF007327B5 /* export_stuff.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = export_stuff.c; sourceTree = "<group>"; };
-		7C38FC102A801FFF007327B5 /* readme.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
-		7C38FC112A801FFF007327B5 /* .gitignore */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		7C38FC122A801FFF007327B5 /* haxx_override.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = haxx_override.c; sourceTree = "<group>"; };
-		7C38FC132A801FFF007327B5 /* plog.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = plog.h; sourceTree = "<group>"; };
 		7C38FC202A804FE1007327B5 /* untether */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; path = untether; sourceTree = "<group>"; };
 		7C6F1CAC2A6372D1006F2486 /* bootstrap.tar */ = {isa = PBXFileReference; lastKnownFileType = archive.tar; path = bootstrap.tar; sourceTree = "<group>"; };
-		7C6F1CAF2A6372D1006F2486 /* tar */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; path = tar; sourceTree = "<group>"; };
+		A2000000000000000000000A /* tar.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = tar.c; sourceTree = "<group>"; };
+		A2000000000000000000000B /* common.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = common.h; sourceTree = "<group>"; };
+		7C9736872A51FD060091D22B /* bootstrap.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = bootstrap.c; sourceTree = "<group>"; };
+		7C9736882A51FD060091D22B /* bootstrap.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bootstrap.h; sourceTree = "<group>"; };
 		7C9736832A51FD060091D22B /* jailbreak.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = jailbreak.h; sourceTree = "<group>"; };
-		7C9736842A51FD060091D22B /* jailbreak.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = jailbreak.m; sourceTree = "<group>"; };
+		7C9736842A51FD060091D22B /* jailbreak.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = jailbreak.c; sourceTree = "<group>"; };
 		7C97368A2A51FF300091D22B /* patchfinder64.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = patchfinder64.c; sourceTree = "<group>"; };
 		7C97368B2A51FF300091D22B /* patchfinder64.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = patchfinder64.h; sourceTree = "<group>"; };
 		7CF100DB2AEE046B00FCAE4D /* sbops.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sbops.h; sourceTree = "<group>"; };
 		8288501022E07303005D10FC /* kernel_memory.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = kernel_memory.c; sourceTree = "<group>"; };
 		8288501122E07303005D10FC /* kernel_memory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = kernel_memory.h; sourceTree = "<group>"; };
-		8288501322E07C14005D10FC /* offsets.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = offsets.m; sourceTree = "<group>"; };
-		8288501422E07C14005D10FC /* offsets.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = offsets.h; sourceTree = "<group>"; };
 		82F179EC22DF4ED700231F8C /* wtfis.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = wtfis.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		82F179EF22DF4ED700231F8C /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		82F179F022DF4ED700231F8C /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -66,10 +65,17 @@
 		82F179FB22DF4ED700231F8C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		82F179FD22DF4ED700231F8C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		82F179FE22DF4ED700231F8C /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
-		82F17A2122DF4EF100231F8C /* exploit.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = exploit.c; sourceTree = "<group>"; };
-		82F17A2222DF4EF100231F8C /* exploit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = exploit.h; sourceTree = "<group>"; };
 		82F17A2422DF4F1C00231F8C /* exploit_utilities.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = exploit_utilities.c; sourceTree = "<group>"; };
 		82F17A2522DF4F1C00231F8C /* exploit_utilities.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = exploit_utilities.h; sourceTree = "<group>"; };
+		A20000000000000000000001 /* device.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = device.c; sourceTree = "<group>"; };
+		A20000000000000000000002 /* kern_rw.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = kern_rw.c; sourceTree = "<group>"; };
+		A20000000000000000000003 /* macho.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = macho.c; sourceTree = "<group>"; };
+		A20000000000000000000004 /* memory.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = memory.c; sourceTree = "<group>"; };
+		A20000000000000000000005 /* patchfinder.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = patchfinder.c; sourceTree = "<group>"; };
+		A20000000000000000000006 /* surface.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = surface.c; sourceTree = "<group>"; };
+		A20000000000000000000007 /* trigon-legacy.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "trigon-legacy.c"; sourceTree = "<group>"; };
+		A20000000000000000000008 /* utils.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = utils.c; sourceTree = "<group>"; };
+		A20000000000000000000009 /* trigon-legacy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "trigon-legacy.h"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -83,26 +89,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		7C38FC0C2A801FFF007327B5 /* dsc_override */ = {
+		7C38FC0C2A801FFF007327B5 /* Additional sources */ = {
 			isa = PBXGroup;
 			children = (
-				7C38FC0D2A801FFF007327B5 /* export_stuff */,
-				7C38FC102A801FFF007327B5 /* readme.md */,
-				7C38FC112A801FFF007327B5 /* .gitignore */,
 				7C38FC122A801FFF007327B5 /* haxx_override.c */,
-				7C38FC132A801FFF007327B5 /* plog.h */,
 			);
-			path = dsc_override;
+			name = "Additional sources";
+			path = wtfis;
 			sourceTree = SOURCE_ROOT;
-		};
-		7C38FC0D2A801FFF007327B5 /* export_stuff */ = {
-			isa = PBXGroup;
-			children = (
-				7C38FC0E2A801FFF007327B5 /* export_stuff.h */,
-				7C38FC0F2A801FFF007327B5 /* export_stuff.c */,
-			);
-			path = export_stuff;
-			sourceTree = "<group>";
 		};
 		7C38FC192A802762007327B5 /* untether */ = {
 			isa = PBXGroup;
@@ -110,7 +104,7 @@
 				7C02A2E62AEDA9E1007EA23C /* untether.tar */,
 				7C02A2E32AE9965D007EA23C /* com.trc.wtfisuntether_iphoneos-arm.deb */,
 				7C02A2D52AE98851007EA23C /* loadruncmd */,
-				7C02A2D62AE98851007EA23C /* main.m */,
+				7C02A2D62AE98851007EA23C /* main.c */,
 				7C02A2D72AE98851007EA23C /* package */,
 				7C02A2DA2AE98851007EA23C /* package-debian */,
 				7C02A2D82AE98851007EA23C /* package.sh */,
@@ -140,34 +134,49 @@
 			isa = PBXGroup;
 			children = (
 				7C38FC192A802762007327B5 /* untether */,
-				7C38FC0C2A801FFF007327B5 /* dsc_override */,
+				7C38FC0C2A801FFF007327B5 /* Additional sources */,
+				A30000000000000000000001 /* Trigon-Legacy */,
 				82F179EF22DF4ED700231F8C /* AppDelegate.h */,
 				82F179F022DF4ED700231F8C /* AppDelegate.m */,
 				82F179F222DF4ED700231F8C /* ViewController.h */,
 				82F179F322DF4ED700231F8C /* ViewController.m */,
 				7C97368A2A51FF300091D22B /* patchfinder64.c */,
 				7C97368B2A51FF300091D22B /* patchfinder64.h */,
-				82F17A2122DF4EF100231F8C /* exploit.c */,
-				82F17A2222DF4EF100231F8C /* exploit.h */,
 				82F17A2422DF4F1C00231F8C /* exploit_utilities.c */,
 				82F17A2522DF4F1C00231F8C /* exploit_utilities.h */,
 				8288501022E07303005D10FC /* kernel_memory.c */,
 				8288501122E07303005D10FC /* kernel_memory.h */,
-				8288501422E07C14005D10FC /* offsets.h */,
+				A2000000000000000000000B /* common.h */,
+				7C9736872A51FD060091D22B /* bootstrap.c */,
+				7C9736882A51FD060091D22B /* bootstrap.h */,
 				7CF100DB2AEE046B00FCAE4D /* sbops.h */,
-				8288501322E07C14005D10FC /* offsets.m */,
 				82F179F522DF4ED700231F8C /* Main.storyboard */,
 				82F179F822DF4ED700231F8C /* Assets.xcassets */,
 				82F179FA22DF4ED700231F8C /* LaunchScreen.storyboard */,
 				82F179FD22DF4ED700231F8C /* Info.plist */,
 				82F179FE22DF4ED700231F8C /* main.m */,
 				7C9736832A51FD060091D22B /* jailbreak.h */,
-				7C9736842A51FD060091D22B /* jailbreak.m */,
+				7C9736842A51FD060091D22B /* jailbreak.c */,
 				7C6F1CAC2A6372D1006F2486 /* bootstrap.tar */,
-				7C6F1CAF2A6372D1006F2486 /* tar */,
-				7C05263B2AF47FAE001F03F2 /* wtfis.list */,
+				A2000000000000000000000A /* tar.c */,
 			);
 			path = wtfis;
+			sourceTree = "<group>";
+		};
+		A30000000000000000000001 /* Trigon-Legacy */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* device.c */,
+				A20000000000000000000002 /* kern_rw.c */,
+				A20000000000000000000003 /* macho.c */,
+				A20000000000000000000004 /* memory.c */,
+				A20000000000000000000005 /* patchfinder.c */,
+				A20000000000000000000006 /* surface.c */,
+				A20000000000000000000007 /* trigon-legacy.c */,
+				A20000000000000000000008 /* utils.c */,
+				A20000000000000000000009 /* trigon-legacy.h */,
+			);
+			path = trigonlegacy;
 			sourceTree = "<group>";
 		};
 		82F17A2722DF57B700231F8C /* Frameworks */ = {
@@ -237,13 +246,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				7C0526382AF44ED8001F03F2 /* com.trc.wtfisuntether_iphoneos-arm.deb in Resources */,
-				7C05263C2AF47FAE001F03F2 /* wtfis.list in Resources */,
 				7C02A2E72AEDA9E1007EA23C /* untether.tar in Resources */,
 				7C6F1CB02A6372D1006F2486 /* bootstrap.tar in Resources */,
 				82F179FC22DF4ED700231F8C /* LaunchScreen.storyboard in Resources */,
 				82F179F922DF4ED700231F8C /* Assets.xcassets in Resources */,
 				82F179F722DF4ED700231F8C /* Main.storyboard in Resources */,
-				7C6F1CB32A6372D1006F2486 /* tar in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -254,18 +261,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7C02A2DD2AE98851007EA23C /* main.m in Sources */,
 				82F17A2622DF4F1C00231F8C /* exploit_utilities.c in Sources */,
-				7C9736852A51FD060091D22B /* jailbreak.m in Sources */,
+				7C9736852A51FD060091D22B /* jailbreak.c in Sources */,
 				82F179F422DF4ED700231F8C /* ViewController.m in Sources */,
 				82F179FF22DF4ED700231F8C /* main.m in Sources */,
 				82F179F122DF4ED700231F8C /* AppDelegate.m in Sources */,
-				82F17A2322DF4EF100231F8C /* exploit.c in Sources */,
+				7C9736862A51FD060091D22B /* bootstrap.c in Sources */,
+				A10000000000000000000009 /* tar.c in Sources */,
 				7C38FC172A801FFF007327B5 /* haxx_override.c in Sources */,
-				8288501522E07C15005D10FC /* offsets.m in Sources */,
 				7C97368D2A51FF300091D22B /* patchfinder64.c in Sources */,
-				7C38FC142A801FFF007327B5 /* export_stuff.c in Sources */,
 				8288501222E07303005D10FC /* kernel_memory.c in Sources */,
+				A10000000000000000000001 /* device.c in Sources */,
+				A10000000000000000000002 /* kern_rw.c in Sources */,
+				A10000000000000000000003 /* macho.c in Sources */,
+				A10000000000000000000004 /* memory.c in Sources */,
+				A10000000000000000000005 /* patchfinder.c in Sources */,
+				A10000000000000000000006 /* surface.c in Sources */,
+				A10000000000000000000007 /* trigon-legacy.c in Sources */,
+				A10000000000000000000008 /* utils.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -439,7 +452,10 @@
 					"$(inherited)",
 					ARM64,
 				);
-				HEADER_SEARCH_PATHS = "\"$(SRCROOT)/wtfis/include\"";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/wtfis/include",
+					"$(SRCROOT)/wtfis/trigonlegacy",
+				);
 				INFOPLIST_FILE = "$(SRCROOT)/wtfis/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -460,7 +476,10 @@
 				PRODUCT_NAME = wtfis;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				TARGETED_DEVICE_FAMILY = "1,2";
-				USER_HEADER_SEARCH_PATHS = "\"$(SRCROOT)/wtfis/include\"";
+				USER_HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/wtfis/include",
+					"$(SRCROOT)/wtfis/trigonlegacy",
+				);
 				VALID_ARCHS = arm64;
 			};
 			name = Debug;
@@ -481,7 +500,10 @@
 					"$(PROJECT_DIR)/wtfis",
 				);
 				GCC_PREPROCESSOR_DEFINITIONS = ARM64;
-				HEADER_SEARCH_PATHS = "\"$(SRCROOT)/wtfis/include\"";
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/wtfis/include",
+					"$(SRCROOT)/wtfis/trigonlegacy",
+				);
 				INFOPLIST_FILE = "$(SRCROOT)/wtfis/Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -502,7 +524,10 @@
 				PRODUCT_NAME = wtfis;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				TARGETED_DEVICE_FAMILY = "1,2";
-				USER_HEADER_SEARCH_PATHS = "\"$(SRCROOT)/wtfis/include\"";
+				USER_HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/wtfis/include",
+					"$(SRCROOT)/wtfis/trigonlegacy",
+				);
 				VALID_ARCHS = arm64;
 			};
 			name = Release;

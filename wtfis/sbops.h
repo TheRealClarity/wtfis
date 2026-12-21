@@ -1,18 +1,10 @@
-//
-//  sbops.h
-//  wtfis
-//
-//  Created by TheRealClarity on 12/05/2023.
-//  Copyright © 2023 Nope. All rights reserved.
-//
-
 #ifndef sbops_h
 #define sbops_h
 
-//this is for iOS 10 or something, but the struct is still the exact same, just that reserved stuff is used on later iOS versions
-//it shouldn't matter at all anyway
+// this is for iOS 10 or something, but the struct is still the exact same, just that reserved stuff is used on later iOS versions
+// it shouldn't matter at all anyway
 
-struct mac_policy_ops{
+struct mac_policy_ops {
     uint64_t mpo_audit_check_postselect;
     uint64_t mpo_audit_check_preselect;
     uint64_t mpo_bpfdesc_label_associate;

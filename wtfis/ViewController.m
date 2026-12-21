@@ -1,14 +1,7 @@
-//
-//  ViewController.m
-//  wtfis
-//
-//  Created by TheRealClarity on 02/07/2023.
-//  Copyright © 2023 TheRealClarity. All rights reserved.
-//
-
 #import "ViewController.h"
-#include "exploit.h"
+#include "kernel_memory.h"
 #include "jailbreak.h"
+#include "trigon-legacy.h"
 
 @interface ViewController ()
 
@@ -28,18 +21,15 @@
 - (IBAction)go:(UIButton*)sender {
     [sender setEnabled:NO];
     [sender setTitle:@"Exploiting..." forState:UIControlStateDisabled];
-    NSLog(@"[i] Give me tfp0");
-    mach_port_t tfp0 = get_tfp0();
-    if(tfp0 == 0) {
+    ret_t ret = trigon_legacy();
+    if(ret != RET_SUCCESS) {
         NSLog(@"[!] Failed to get tfp0!");
         [sender setTitle:@"wtf?" forState:UIControlStateDisabled];
         [sender setNeedsLayout];
         [sender layoutIfNeeded];
         return;
     }
-    NSLog(@"[i] Give me kslide");
-    uint64_t slide = get_kernel_slide();
-    int lol = jailbreak(tfp0, slide, our_task_addr);
+    int lol = jailbreak();
     if(lol){
         UIAlertView *alert = [[UIAlertView alloc] initWithTitle:@"LOG" message:@"Fail" delegate:self cancelButtonTitle:@"OK" otherButtonTitles:@"OK", nil];
         [alert show];
